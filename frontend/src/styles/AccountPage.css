@@ -1,0 +1,13 @@
+.account-page .profile-summary{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.account-page .info .name{font-weight:700}
+
+.quick-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.quick-box{border:1px dashed var(--line);border-radius:12px;padding:12px;background:#fff}
+.quick-label{color:var(--muted);font-size:12px;margin-bottom:4px}
+.quick-value{font-weight:600}
+
+.actions{display:flex;gap:10px;justify-content:flex-end;margin-top:8px}
+
+.security-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.security-item{border:1px solid var(--line);border-radius:12px;padding:14px;background:#fafafa}
+.si-title{font-weight:600;margin-bottom:4px}

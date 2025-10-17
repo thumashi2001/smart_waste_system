@@ -1,0 +1,38 @@
+.payment-wrap{display:flex;flex-direction:column;min-height:calc(100vh - 56px)}
+.payment-topbar{height:44px;background:#3e4753;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 16px}
+.payment-topbar .tb-left,.payment-topbar .tb-right{opacity:.9}
+
+.payment-page{max-width:560px;margin:24px auto 0;padding:0 16px}
+.pg-title{text-align:center;margin:0 0 16px}
+
+.amount-box{text-align:center;padding:18px 6px}
+.amount{font-size:28px;font-weight:800;margin-top:4px}
+
+/* method chooser */
+.methods{display:flex;flex-direction:column;gap:10px;margin-bottom:10px}
+.method{
+  border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;gap:10px;align-items:center;
+  background:#fff;cursor:pointer;
+}
+.method input{margin-right:4px}
+.method.active{border-color:var(--primary);box-shadow:0 0 0 3px rgba(91,91,214,.12)}
+.m-ico{font-size:18px;line-height:0}
+
+/* simple responsive grid */
+.grid-2{display:grid;grid-template-columns:1fr 1fr}
+.gap-12{gap:12px}
+@media (max-width:680px){.grid-2{grid-template-columns:1fr}}
+
+/* form fields */
+.ff{display:flex;flex-direction:column}
+.ff-full{grid-column:1/-1}
+.ff-label{font-size:13px;color:#475569;margin-bottom:6px}
+.ff-input{
+  border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px;outline:none;background:#fff;
+}
+.ff-input:focus{border-color:var(--primary);box-shadow:0 0 0 2px rgba(91,91,214,.15)}
+.ff-input-error{border-color:#ef4444}
+.ff-msg{color:#b91c1c;font-size:12px;margin-top:4px}
+
+/* button spacing */
+.payment-page .btn.btn-full{margin-top:6px}

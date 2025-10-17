@@ -1,0 +1,81 @@
+.sidebar {
+  width: 250px;
+  background: #fff;
+  border-right: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100vh;
+  padding: 16px;
+}
+
+.user-card {
+  display: flex;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.user-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 12px;
+}
+
+.user-meta .name {
+  font-weight: 600;
+  color: #111827;
+}
+
+.user-meta .email {
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+.nav {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  padding: 10px 12px;
+  border-radius: 8px;
+  color: #374151;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.nav-item .icon {
+  margin-right: 10px;
+}
+
+.nav-item:hover {
+  background: #f3f4f6;
+}
+
+.nav-item.active {
+  background: #eef2ff;
+  color: #4f46e5;
+}
+
+.nav-item.disabled {
+  color: #9ca3af;
+  cursor: not-allowed;
+}
+
+.logout {
+  margin-top: 20px;
+  color: #dc2626;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.logout:hover {
+  opacity: 0.7;
+}
